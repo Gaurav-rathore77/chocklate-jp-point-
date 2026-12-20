@@ -54,7 +54,7 @@ export function Hero() {
             variants={container}
             initial="hidden"
             animate="show"
-            className="relative z-10"
+            className="relative z-10 min-w-0"
           >
             <motion.div variants={item} className="flex items-center gap-4">
               <span className="h-px w-10 bg-accent sm:w-14" />
@@ -87,14 +87,14 @@ export function Hero() {
               className="mt-10 flex flex-wrap items-center gap-3 sm:gap-4"
             >
               <Button href="#menu" variant="primary" size="lg">
-                Explore Menu
+                EXPLORE MENU
                 <ArrowRight
                   className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
                   aria-hidden="true"
                 />
               </Button>
               <Button href="#reserve" variant="outline" size="lg">
-                Reserve Your Table
+                RESERVE YOUR TABLE
               </Button>
             </motion.div>
 
@@ -111,14 +111,14 @@ export function Hero() {
             initial={reduceMotion ? false : { opacity: 0, scale: 1.06, y: 40 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: reduceMotion ? 0 : 1.5, ease }}
-            className="relative"
+            className="relative min-w-0"
           >
             {/* Offset hairline frame */}
             <span
               aria-hidden="true"
               className="absolute -bottom-5 -right-5 hidden h-full w-full border border-line/80 sm:block"
             />
-            <div className="relative h-[54vh] min-h-[340px] w-full overflow-hidden border border-line bg-charcoal sm:h-[64vh] lg:h-[76vh]">
+            <div className="relative h-[54vh] min-h-[340px] w-full min-w-0 overflow-hidden border border-line bg-charcoal sm:h-[64vh] lg:h-[76vh]">
               <Image
                 src={HERO_IMAGE}
                 alt="Sushi counter with a chef preparing premium Japanese-inspired dishes"

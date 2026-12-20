@@ -27,7 +27,7 @@ export function MenuGrid() {
         <div
           role="group"
           aria-label="Filter menu by category"
-          className="flex w-max flex-wrap gap-2"
+          className="flex flex-wrap gap-2"
         >
           {menuCategories.map((category) => {
             const isActive = active === category;

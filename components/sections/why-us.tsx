@@ -65,7 +65,7 @@ export function ExperienceBlocks() {
                   aria-hidden="true"
                   className="absolute left-0 top-0 h-px w-0 bg-accent transition-all duration-500 group-hover:w-full"
                 />
-                <span className="block font-heading text-7xl leading-none text-outline transition-colors duration-500 group-hover:text-accent lg:text-8xl">
+                <span className="block font-heading text-7xl leading-none text-outline lg:text-8xl">
                   {block.number}
                 </span>
                 <h3 className="mt-8 font-heading text-2xl uppercase tracking-tight text-cream transition-colors duration-300 group-hover:text-accent sm:text-3xl">

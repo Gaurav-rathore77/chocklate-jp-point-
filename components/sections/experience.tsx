@@ -79,7 +79,7 @@ export function Experience() {
 
           <div className="mt-10">
             <Button href="#approach" variant="primary" size="lg">
-              Explore Our Experience
+              EXPLORE OUR EXPERIENCE
               <ArrowRight
                 className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
                 aria-hidden="true"

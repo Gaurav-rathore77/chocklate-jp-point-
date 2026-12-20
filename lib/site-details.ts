@@ -7,5 +7,5 @@ export const siteDetails = {
   phone: "(000) 000-0000",
   email: "hello@jppoint.example",
   hours: "Tuesday – Sunday, 12:00 PM – 11:00 PM",
-  mapQuery: "Shibuya, Tokyo",
+  mapQuery: "India",
 } as const;

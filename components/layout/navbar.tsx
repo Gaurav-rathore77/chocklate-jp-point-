@@ -103,7 +103,7 @@ export function Navbar() {
 
         <div className="hidden justify-self-end lg:block">
           <Button href="#reserve" variant="primary" size="sm">
-            Book a Table
+            BOOK A TABLE
             <ArrowUpRight
               className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
               aria-hidden="true"
@@ -160,9 +160,22 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -16 }}
             transition={{ duration: 0.35, ease }}
-            className="fixed inset-0 z-40 flex flex-col justify-center bg-ink/98 px-6 pb-10 pt-24 backdrop-blur-xl sm:px-10 lg:hidden"
+            className="fixed inset-0 z-[70] flex flex-col justify-center bg-ink/98 px-6 pb-10 pt-24 backdrop-blur-xl sm:px-10 lg:hidden"
           >
             <div className="bg-texture pointer-events-none absolute inset-0 opacity-60" />
+            <div className="relative flex items-center justify-between px-1 pb-4">
+              <span className="font-heading text-2xl uppercase tracking-[0.1em] text-cream">
+                JP<span className="text-accent">Point</span>
+              </span>
+              <button
+                type="button"
+                onClick={() => setMenuOpen(false)}
+                aria-label="Close menu"
+                className="flex h-10 w-10 items-center justify-center border border-line text-cream transition-colors duration-300 hover:border-accent hover:text-accent"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
             <motion.ul
               initial="hidden"
               animate="show"
@@ -215,7 +228,7 @@ export function Navbar() {
                 className="w-full"
                 onLinkClick={() => setMenuOpen(false)}
               >
-                Book a Table
+                BOOK A TABLE
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </Button>
             </div>
